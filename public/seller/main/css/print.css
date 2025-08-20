@@ -1,0 +1,178 @@
+
+
+* {
+	font-family: "Open Sans";
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+:root {
+	--bs-white: #fff;
+	--grey: #f1f0f6;
+	--dark-grey: #8d8d8d;
+	--light: #fff;
+	--dark: #000;
+	--green: #81d43a;
+	--light-green: #e3ffcb;
+	--blue: #7a3989;
+	--light-blue: #d0e4ff;
+	--dark-blue: #0c5fcd;
+	--red: #fc3b56;
+	--bs-darkorange: #ff2b2b;
+}
+
+html {
+	overflow-x: hidden;
+}
+
+body {
+	background: var(--grey);
+	overflow-x: hidden;
+}
+
+a {
+	text-decoration: none !important;
+}
+
+li {
+	list-style: none;
+}
+
+
+
+/* 
+Invoice Print */
+.print-invoice
+.invoice-area  
+.date-copy-time{
+    display: flex;
+    justify-content: space-between;
+}
+
+.print-invoice {
+	padding: 50px 200px;
+}
+.invoice-area {
+	border: 1px solid #ddd;
+	padding: 30px;
+}
+
+
+.invoice-section {
+	display: flex;
+	justify-content: space-between;
+}
+
+.invoice-area .table thead tr th {
+	padding: 2px !important;
+	margin: auto;
+	text-align: center;
+	font-size: 13px;
+}
+.invoice-area .table tbody tr td {
+	padding: 2px !important;
+	margin: auto;
+	font-size: 13px;
+	text-align: center;
+	color: #007941;
+}
+
+.company-introduce {
+	padding: 10px 0;
+}
+.invoice-section
+.company-customer
+.company-introduce img {
+	width: 80px;
+	height: 30px;
+	object-fit: cover;
+
+}
+.company-introduce p {
+	margin: 0 !important;
+	text-align: center;
+}
+.customer-introduce {
+	padding: 20px 0;
+}
+
+.customer-introduce p {
+	margin: 0 !important;
+	padding-bottom: 3px;
+}
+.customer-introduce h6 {
+	padding-top: 10px;
+}
+
+.invoice-info {
+	padding: 10px 0;
+}
+
+.invoice-info h1 {
+	font-size: 30px;
+}
+.invoice-info p {
+	margin: 0 !important;
+	padding-bottom: 3px;
+}
+
+.product-info {
+	padding: 20px 0;
+}
+.invoice-section
+.invoice-Product
+.product-info img{
+	width: 80px;
+	height: 30px;
+	object-fit: cover;
+}
+.product-info p {
+	margin: 0 !important;
+	text-align: center;
+
+}
+.stamp-summery {
+	display: flex;
+	justify-content: space-between;
+}
+
+.invoice-stamp {
+	width: 30%;
+}
+.invoice-stamp img {
+	padding-top: 30px;
+	width: 100px;
+}
+.invoice-summery {
+	width: 30%;
+}
+.invoice-summery p {
+	text-align: start;
+	font-weight: 500;
+}
+.invoice-summery p span {
+	float: right;
+}
+
+@media (max-width: 950px) {
+	.print-invoice {
+		padding: 50px 100px;
+	}
+}
+@media (max-width: 673px) {
+	.print-invoice {
+		padding: 50px 50px;
+	}
+}
+@media (max-width: 573px) {
+	.print-invoice {
+		padding: 50px 10px;
+	}
+}
+@media (max-width: 515px) {
+	.invoice-area {
+		border: 1px solid #ddd;
+		padding: 10px;
+	}
+}

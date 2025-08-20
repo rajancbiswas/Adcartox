@@ -1,0 +1,280 @@
+@media screen and (max-width: 768px) {
+	#content {
+		position: relative;
+		width: calc(100% - 60px);
+		transition: all 0.3s ease;
+	}
+	nav .nav-link,
+	nav .divider {
+		display: none;
+	}
+}
+@media screen and (max-width: 627px) {
+	.product-row .product-info .prodbox {
+		display: flex;
+		flex-direction: column;
+		width: 100%;
+	}
+	.product-row .product-info label {
+		width: 100% !important;
+		display: block;
+		white-space: nowrap;
+		padding: 3px 0 !important;
+	}
+
+	.product-row .product-info .prodbox input {
+		width: 100% !important;
+	}
+	.product-row .product-info .prodbox select {
+		width: 100% !important;
+	}
+
+	.taglb{
+		width: 100% !important;
+	}
+	.taginp{
+		width: 100% !important;
+	}
+
+	.tag-seo {
+		display: flex;
+		flex-direction: column;
+		padding: 10px;
+	}
+	.tag-seo label {
+		width: 100% !important;
+	}
+
+	.tags-input-wrapper {
+		width: 100% !important;
+	}
+	.metatex {
+		width: 100% !important;
+	}
+
+	
+.meta-col{
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+}
+}
+
+@media screen and (max-width: 1205px) {
+	#sidebar {
+		position: fixed;
+		max-width: 60px;
+		width: 100%;
+		background: var(--light);
+		top: 0;
+		left: 0;
+		height: 100%;
+		overflow-y: auto;
+		scrollbar-width: none;
+		transition: all 0.3s ease;
+		z-index: 200;
+	}
+	#sidebar.hide {
+		max-width: 60px;
+	}
+	#sidebar.hide:hover {
+		max-width: 260px;
+	}	
+	#sidebar:hover {
+		max-width: 260px;
+	}	
+
+	#sidebar:not(:hover) .side-dropdown li {
+		display: none;
+	}
+	
+
+	/* CONTENT */
+	#content { 
+		position: relative;
+		width: calc(100% - 60px);
+		left: 60px;
+		transition: all 0.3s ease;
+	}
+	#sidebar.hide + #content {
+		width: calc(100% - 60px);
+		left: 60px;
+	}
+	
+	#sidebar .side-menu {
+		
+		padding: 0 6px;
+	}
+
+
+
+}
+@media screen and (max-width: 1005px) {
+	main .latest-most{
+		display: flex;
+		flex-direction: column;
+		margin-top: 20px;
+		grid-gap: 20px;
+		width: 100%;
+	}
+	main .latest-most .latest-order{
+
+		width: 100%;
+	
+		padding: 20px;
+		background-color: white;
+		margin: 0 0px 0 0;
+	}
+	main .latest-most .most-product{
+		width: 100%;
+	
+		padding: 20px;
+		background-color: white;
+		margin: 0 0 0 0px;
+	
+	}
+
+}
+@media screen and (max-width: 595px) {
+main .latest-most .table thead th:nth-child(2),
+main .latest-most .table tbody td:nth-child(2) {
+	  display: none;
+	}
+	
+	main .latest-most .table thead th:last-child,
+	main .latest-most .table tbody td:last-child {
+	  display: none;
+	}
+
+}
+
+
+
+
+
+
+@media screen and (max-width: 693px) {
+	
+main .latest-product-seller{
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	grid-gap: 20px;
+	margin-top: 20px;
+	width: 100%;
+}
+
+main .latest-product-seller .latest-product{
+	width: 100%;
+	padding: 20px;
+	background-color: white;
+	margin: 0 0px 0 0;
+
+}
+
+main .latest-product-seller .latest-seller{
+	width: 100%;
+	padding: 20px;
+	background-color: white;
+	margin: 0 0 0 0px;
+
+}
+	
+
+}
+@media screen and (max-width: 700px) {
+	main .info-data {
+		grid-template-columns: repeat(2, 1fr);
+		grid-gap: 20px;
+	}
+	
+
+}
+@media screen and (max-width: 1016px) {
+	main .graphBox {
+		grid-template-columns: repeat(2, 1fr);
+		grid-gap: 20px;
+	}
+	
+
+}
+@media screen and (max-width: 412px) {
+	main .graphBox {
+		grid-template-columns: repeat(1, 1fr);
+		grid-gap: 20px;
+	}
+	
+
+}
+@media screen and (max-width: 990px) {
+	main .graphBox2 {
+		grid-template-columns: repeat(1, 1fr);
+		grid-gap: 20px;
+	}
+
+	
+
+}
+@media screen and (max-width: 740px) {
+	main .product-bulk{
+		width: 90%;
+		margin: auto;
+	}
+
+	
+
+}
+@media screen and (max-width: 731px) {
+	
+.show-ticket{
+	width: 100%;
+	
+}
+
+
+}
+@media screen and (max-width: 477px) {
+	
+.show-ticket{
+	width: 100%;
+	margin: auto;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	text-align: center;
+	
+}
+.ticket-info{
+	text-align: left;
+	margin: auto;
+}
+
+
+}
+@media screen and (max-width: 601px) {
+	
+	main .reply-store{
+
+		width: 100%;
+		margin: auto;
+		display: flex;
+		flex-direction: column;
+		justify-content: space-between;
+		margin-top: 20px;
+	
+	}
+	
+main .reply-store .reply-send{
+
+	width: 100%;
+	
+	
+}
+main .reply-store .all-reply{
+
+	width: 100%;
+	
+
+}
+
+}
